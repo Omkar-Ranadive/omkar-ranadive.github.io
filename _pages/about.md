@@ -66,7 +66,7 @@ Responsible for research, development, and productionization of machine learning
 * Developing a foundational deep learning model for neurological disorders.
 * Designed an ISO 27001-compliant compute cluster with logically segregated environments and strict access controls, utilizing Kubernetes taints and tolerations to optimize workload isolation for specialized machine learning tasks.
 * Architected a FastAPI-based API Gateway deployed on GCP Cloud Run, serving as a centralized service that acts as a security boundary and reverse proxy which aggregates backend services and exposes them through a single, secure interface. 
-* Built a secure remote development workflow by developing a custom VSCode extension and a Go local helper, enabling users to securely authenticate, provision, and manage remote compute sessions directly from their local IDE.
+* Built a multi-cloud compute platform (AWS/GCP) with a GKE provisioning worker, VM host agents, and ephemeral SSH certificates, letting users launch and connect to remote instances directly from VSCode via a custom Go helper.
 * Structured a modular Terraform setup to manage and deploy cloud infrastructure from a central repo, decoupling service-level configs into version-tagged modules inside their own repos.
 * Built an event-driven hooks system that lets users set custom rules to automatically trigger multi-stage ML pipelines whenever clinical study data is uploaded.
 * Implemented a dedicated database service using FastAPI and SQLAlchemy to query CloudSQL Postgres, providing a secure, read-only data access layer for backend services. 
